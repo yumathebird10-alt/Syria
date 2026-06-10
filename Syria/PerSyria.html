@@ -1,0 +1,278 @@
+<!doctype html>
+<html>
+<head>
+	<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Friends, Digitally Wrapped</title>
+    <link rel="stylesheet" href="../Documents/Unnamed Site 2/Syssi.css">
+</head>
+<body>
+
+    <div id="game-container">
+
+        <div id="screen-popup" class="screen active">
+            <div class="retro-popup">
+                <div class="popup-title">
+                    <span>gift.exe</span>
+                    <span style="cursor: pointer;">X</span>
+                </div>
+                <div class="popup-body">
+                    <div id="popup-icon" style="font-size: 32px; margin-bottom: 15px;">🎁</div>
+                    <div id="popup-text">Aurora wants to send you a gift</div>
+                    <div class="popup-buttons">
+                        <button class="win-btn" onclick="handleDecline()" id="btn-decline">Decline</button>
+                        <button class="win-btn" onclick="nextScreen('screen-intro')">Accept</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="screen-intro" class="screen">
+            <div class="ds-console">
+                <div class="ds-top-screen">
+                    <h1>★ ★ ★<br><br>Friends,<br>Digitally Wrapped<br><br>for Syria</h1>
+                </div>
+                <div class="ds-hinge"></div>
+                <div class="ds-bottom-screen">
+                    <button class="rpg-btn btn-blink" onclick="nextScreen('screen-menu')">CLICK TO START</button>
+                </div>
+            </div>
+        </div>
+
+        <div id="screen-menu" class="screen">
+            <h2 class="menu-title">✉ CLICK YOUR GIFTS ✉</h2>
+            <div class="gifts-grid">
+                
+                <div class="grid-item" onclick="nextScreen('screen-letter')">
+                    <svg viewBox="0 0 24 24">
+                        <path fill="#ff4757" d="M20,4H4C2.9,4,2,4.9,2,6v12c0,1.1,0.9,2,2,2h16c1.1,0,2,-0.9,2,-2V6C22,4.9,21.1,4,20,4z M20,8l-8,5L4,8V6l8,5l8-5V8z"/>
+                    </svg>
+                    <span>LETTER</span>
+                </div>
+
+                <div class="grid-item" onclick="nextScreen('screen-music')">
+                    <svg viewBox="0 0 24 24">
+                        <path fill="#2ed573" d="M12,2C6.5,2,2,6.5,2,12v7c0,1.1,0.9,2,2,2h3v-8H4v-1c0-4.4,3.6-8,8-8s8,3.6,8,8v1h-3v8h3c1.1,0,2-0.9,2-2v-7C22,6.5,17.5,2,12,2z"/>
+                    </svg>
+                    <span>MUSIC</span>
+                </div>
+
+                <div class="grid-item" onclick="nextScreen('screen-countdown')">
+                    <svg viewBox="0 0 24 24">
+                        <path fill="#ffa502" d="M12,2C7.6,2,4,5.6,4,10c0,1.7,0.5,3.3,1.5,4.7L3.7,16.5c-0.4,0.4-0.4,1,0,1.4s1,0.4,1.4,0l1.8-1.8C8.3,17.5,10.1,18,12,18c4.4,0,8-3.6,8-8S16.4,2,12,2z M12,16c-3.3,0-6-2.7-6-6s2.7-6,6-6s6,2.7,6,6S15.3,16,12,16z M12.5,6H11v5l4.2,2.5l0.8-1.2l-3.5-2.1V6z"/>
+                    </svg>
+                    <span>WATCH</span>
+                </div>
+
+                <div class="grid-item" onclick="nextScreen('screen-camera')">
+                    <svg viewBox="0 0 24 24">
+                        <path fill="#1e90ff" d="M4,4H20A2,2 0 0,1 22,6V18A2,2 0 0,1 20,20H4A2,2 0 0,1 2,18V6A2,2 0 0,1 4,4M12,7A5,5 0 0,0 7,12A5,5 0 0,0 12,17A5,5 0 0,0 17,12A5,5 0 0,0 12,7M12,9A3,3 0 0,1 15,12A3,3 0 0,1 12,15A3,3 0 0,1 9,12A3,3 0 0,1 12,9Z"/>
+                    </svg>
+                    <span>CAMERA</span>
+                </div>
+
+            </div>
+        </div>
+
+        <div id="screen-letter" class="screen sub-screen">
+            <div class="letter-box">
+                Ciao Syssi, stai passando un brutto periodo e voglio mostrarti la mia presenza forse in un modo diverso dal solito, perchè ci tengo davvero a te.
+
+                 Non so cosa o il perché, ma qualsiasi cosa sia io sarò sempre qui per te a provare a tirarti fuori dal fondo o semplicemente a strapparti un sorriso.
+
+                 Ogni ricordo che abbiamo condiviso è un tesoro prezioso nel mio cuore.
+				Dai momenti di risate incontrollabili alle conversazioni profonde la notte in party, con Luna che alle 6 del mattino come un orologio iniziava a miagolare facendo chiudere le nostre chiacchierate.
+				
+                 La tua presenza nella mia vita è un dono inestimabile e la tua amicizia è uno dei più grandi regali che abbia mai ricevuto. La tua gentilezza, la tua generosità sono qualità rare e preziose, e sono grata di averti conosciuta e di poter condividere la vita con te.
+
+                 Grazie per essere sempre stata al mio fianco, per avermi ascoltata lamentarmi tante volte e aver scelto di restare, ed anch'io voglio farlo con te, non perché ti debba un favore morale, ma semplicemente perché lo voglio.
+
+                 Non vedo l'ora di rivederti e creare molti altri meravigliosi ricordi insieme e di conoscerti sempre di più.
+
+                Ti voglio un mondo di bene. Sarai per sempre un pezzo fondamentale del mio cuore.
+                
+                P.S. Continuerei a sceglierti come amica in ogni universo.❤
+				
+            </div>
+            <div class="back-container">
+                <button class="rpg-btn" onclick="nextScreen('screen-menu')">◀ BACK</button>
+            </div>
+        </div>
+
+        <div id="screen-music" class="screen sub-screen">
+            <div class="music-player">
+                <div class="vinyl-container">
+                    <div id="vinyl-disc" class="vinyl">
+                        <div class="vinyl-center"></div>
+                    </div>
+                </div>
+                <div class="track-info">
+                    <div style="font-size: 10px; color: #888; margin-bottom: 5px;">Now Playing</div>
+                    <div class="track-title">Rolling Girl</div>
+                    <div class="track-author">Hatsune Miku</div>
+                </div>
+                <div class="player-controls">
+                    <button class="ctrl-btn" id="play-button" onclick="toggleMusic()">
+                        <svg id="play-icon" width="50" height="50" viewBox="0 0 24 24" fill="#1db954">
+                            <path d="M8 5v14l11-7z"/>
+                        </svg>
+                    </button>
+                </div>
+                <audio id="audio-track" src="Syria/Rolling Girl (ローリンガール) feat. Hatsune Miku_320k.mp3" loop></audio>
+            </div>
+            <div class="back-container">
+                <button class="rpg-btn" onclick="nextScreen('screen-menu')">◀ BACK</button>
+            </div>
+        </div>
+
+        <div id="screen-countdown" class="screen sub-screen">
+            <h2 class="countdown-title">Time Until We See Each Other ⌛</h2>
+            
+            <div class="timer-grid">
+                <div class="timer-box">
+                    <div id="days" class="timer-val">00</div>
+                    <div class="timer-lbl">DAYS</div>
+                </div>
+                <div class="timer-box">
+                    <div id="hours" class="timer-val">00</div>
+                    <div class="timer-lbl">HOURS</div>
+                </div>
+                <div class="timer-box">
+                    <div id="minutes" class="timer-val">00</div>
+                    <div class="timer-lbl">MINS</div>
+                </div>
+                <div class="timer-box">
+                    <div id="seconds" class="timer-val">00</div>
+                    <div class="timer-lbl">SECS</div>
+                </div>
+            </div>
+
+            <div class="back-container">
+                <button class="rpg-btn" onclick="nextScreen('screen-menu')">◀ BACK</button>
+            </div>
+        </div>
+
+        <div id="screen-camera" class="screen sub-screen">
+            <h2 class="menu-title" style="color:#4a3119; text-shadow:none; margin-top: 25px;">Our Memories 📸</h2>
+            
+            <div class="gallery-container">
+                <div class="polaroid" style="--r: -3deg;">
+                    <img src="Syria/foto Syssy 1.jpg" alt="Memoria 1">
+                    <span>Together 🌟</span>
+                </div>
+
+                <div class="polaroid" style="--r: 4deg;">
+                    <img src="Syria/foto Syssi 2.jpg" alt="Memoria 2">
+                    <span>Adventures 🌊</span>
+                </div>
+
+                <div class="polaroid" style="--r: -2deg;">
+                    <img src="Syria/fito Syssi 3.jpg" alt="Memoria 3">
+                    <span>My Girl ✨</span>
+                </div>
+
+                <div class="polaroid" style="--r: 3deg;">
+                    <img src="Syria/foto Syssi 4.jpg" alt="Memoria 4">
+                    <span>Forever Us 👯‍♀️</span>
+                </div>
+            </div>
+            <div class="back-container">
+                <button class="rpg-btn" onclick="nextScreen('screen-menu')">◀ BACK</button>
+            </div>
+        </div>
+
+    </div>
+
+    <script>
+        function nextScreen(screenId) {
+            const screens = document.querySelectorAll('.screen');
+            screens.forEach(screen => screen.classList.remove('active'));
+            
+            const currentScreen = document.getElementById(screenId);
+            if (currentScreen) {
+                currentScreen.classList.add('active');
+            }
+
+            // Ferma la musica se esci dal lettore
+            if(screenId !== 'screen-music') {
+                const audio = document.getElementById('audio-track');
+                const vinyl = document.getElementById('vinyl-disc');
+                if(audio && !audio.paused) {
+                    audio.pause();
+                    vinyl.classList.remove('playing');
+                    document.getElementById('play-icon').innerHTML = '<path d="M8 5v14l11-7z"/>';
+					
+                }
+            }
+        }
+
+        let declineCount = 0;
+        function handleDecline() {
+            const popupText = document.getElementById('popup-text');
+            const popupIcon = document.getElementById('popup-icon');
+            const btnDecline = document.getElementById('btn-decline');
+
+            declineCount++;
+
+            if (declineCount === 1) {
+                popupIcon.innerHTML = "😢";
+                popupText.innerHTML = "WHYYYY???";
+                btnDecline.innerHTML = "No...";
+            } else if (declineCount === 2) {
+                popupIcon.innerHTML = "😡";
+                popupText.innerHTML = "OK FINE, Accept it!";
+                btnDecline.style.style.display = "none"; 
+            }
+        }
+
+        function toggleMusic() {
+            const audio = document.getElementById('audio-track');
+            const vinyl = document.getElementById('vinyl-disc');
+            const playIcon = document.getElementById('play-icon');
+		
+
+            if (audio.paused) {
+                audio.play().catch(e => console.log("Audio play blocked by browser interaction rules"));
+                vinyl.classList.add('playing');
+                playIcon.innerHTML = '<path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/>';
+            } else {
+                audio.pause();
+                vinyl.classList.remove('playing');
+                playIcon.innerHTML = '<path d="M8 5v14l11-7z"/>';
+            }
+        }
+
+        // Timer dinamico aggiornato (Data Obiettivo: 7 Luglio 2026)
+        const targetDate = new Date('July 10, 2026 00:00:00').getTime();
+
+        setInterval(function() {
+            const now = new Date().getTime();
+            const difference = targetDate - now;
+
+            const days = Math.floor(difference / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((difference % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((difference % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((difference % (1000 * 60)) / 1000);
+
+            if(document.getElementById('days')) {
+                document.getElementById('days').innerHTML = days < 10 ? '0' + days : days;
+                document.getElementById('hours').innerHTML = hours < 10 ? '0' + hours : hours;
+                document.getElementById('minutes').innerHTML = minutes < 10 ? '0' + minutes : minutes;
+                document.getElementById('seconds').innerHTML = seconds < 10 ? '0' + seconds : seconds;
+            }
+        }, 1000);
+    </script> 
+</body>
+</html>
+
+<meta charset="utf-8">
+<title>Untitled Document</title>
+<link href="file:///C|/Users/Aurora/Desktop/Syria/Syssi.css" rel="stylesheet" type="text/css">
+</head>
+
+<body>
+</body>
+</html>
